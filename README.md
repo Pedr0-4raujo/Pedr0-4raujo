@@ -59,8 +59,8 @@ Estudante de Engenharia de Software na UCB, com foco em programação orientada 
   <a href="https://github.com/Pedr0-4raujo/Projeto-delivery">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Pedr0-4raujo&repo=Projeto-delivery&bg_color=0b1026&title_color=a78bfa&text_color=c4b5fd&icon_color=7c3aed&border_color=2e1a6b" alt="Projeto-delivery" />
   </a>
-  <a href="https://github.com/Pedr0-4raujo/Programa-o-Orientada-a-Objeto">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Pedr0-4raujo&repo=Programa-o-Orientada-a-Objeto&bg_color=0b1026&title_color=a78bfa&text_color=c4b5fd&icon_color=7c3aed&border_color=2e1a6b" alt="Programa-o-Orientada-a-Objeto" />
+  <a href="https://github.com/Pedr0-4raujo/portal-da-matematica">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Pedr0-4raujo&repo=portal-da-matematica&bg_color=0b1026&title_color=a78bfa&text_color=c4b5fd&icon_color=7c3aed&border_color=2e1a6b" alt="Portal da Matemática" />
   </a>
 </div>
 
